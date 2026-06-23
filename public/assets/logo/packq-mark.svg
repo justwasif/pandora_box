@@ -1,0 +1,28 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PackQ">
+  <defs>
+    <linearGradient id="pq-stem" x1="20" y1="14" x2="40" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e40af"></stop>
+      <stop offset="1" stop-color="#1d4ed8"></stop>
+    </linearGradient>
+    <linearGradient id="pq-face1" x1="38" y1="10" x2="78" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60a5fa"></stop>
+      <stop offset="1" stop-color="#3b82f6"></stop>
+    </linearGradient>
+    <linearGradient id="pq-face2" x1="78" y1="20" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b82f6"></stop>
+      <stop offset="1" stop-color="#2563eb"></stop>
+    </linearGradient>
+    <linearGradient id="pq-face3" x1="40" y1="44" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563eb"></stop>
+      <stop offset="1" stop-color="#1e40af"></stop>
+    </linearGradient>
+  </defs>
+  
+  <path d="M22 14 L40 9 L40 87 L22 91 Z" fill="url(#pq-stem)"></path>
+  
+  <path d="M40 9 L74 15 L80 36 L40 31 Z" fill="url(#pq-face1)"></path>
+  
+  <path d="M74 15 L80 36 L66 58 L56 40 Z" fill="url(#pq-face2)"></path>
+  
+  <path d="M40 31 L80 36 L66 58 L40 53 Z" fill="url(#pq-face3)"></path>
+</svg>

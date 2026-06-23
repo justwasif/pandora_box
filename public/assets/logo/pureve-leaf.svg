@@ -1,0 +1,13 @@
+<svg width="80" height="88" viewBox="0 0 80 88" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Purevé">
+  <g stroke="#c9a84c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M40 6&#xA;             C54 18 64 30 64 46&#xA;             C64 62 53 72 40 78&#xA;             C27 72 16 62 16 46&#xA;             C16 30 26 18 40 6 Z"></path>
+    
+    <line x1="40" y1="12" x2="40" y2="74"></line>
+    
+    <path d="M40 26 L26 34 M40 26 L54 34"></path>
+    <path d="M40 38 L22 48 M40 38 L58 48"></path>
+    <path d="M40 50 L26 58 M40 50 L54 58"></path>
+    <path d="M40 18 L31 24 M40 18 L49 24"></path>
+  </g>
+</svg>
