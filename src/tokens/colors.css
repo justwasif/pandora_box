@@ -1,0 +1,63 @@
+/* ============================================================
+   PackQ — Color tokens
+   Dark navy product UI with electric-blue (#2563eb) accent.
+   Base palette + semantic aliases.
+   ============================================================ */
+:root {
+  /* ---- Surfaces (darkest -> lightest navy) ---- */
+  --bg-primary:      #0a0d14;  /* app canvas / page */
+  --bg-secondary:    #0f1422;  /* sidebar, panels */
+  --bg-card:         #131929;  /* cards, inputs raised */
+  --bg-card-hover:   #1a2235;  /* card hover */
+  --bg-selected:     #0d1f3c;  /* selected card / active nav fill */
+  --bg-elevated:     #182033;  /* popovers, dropdown menus */
+  --bg-canvas-3d:    #000000;  /* pure-black 3D viewport */
+  --bg-canvas-light: #f5f6f8;  /* dieline artboard (light) */
+
+  /* ---- Borders ---- */
+  --border-default:  #1e2d45;  /* hairline dividers, card borders */
+  --border-subtle:   #16203a;  /* faint internal dividers */
+  --border-strong:   #2a3a57;  /* hovered / emphasized edge */
+  --border-selected: #2563eb;  /* selected / focus ring */
+
+  /* ---- Accent (electric blue) ---- */
+  --accent-blue:        #2563eb;  /* primary actions, active state */
+  --accent-blue-hover:  #1d4ed8;  /* hover/press darken */
+  --accent-blue-light:  #3b82f6;  /* lighter blue, links, highlights */
+  --accent-blue-glow:   rgba(37, 99, 235, 0.40); /* glow / shadow tint */
+  --accent-blue-faint:  rgba(37, 99, 235, 0.10); /* active nav bg, subtle fills */
+  --accent-blue-soft:   rgba(37, 99, 235, 0.18); /* hover fills, chips */
+
+  /* ---- Text ---- */
+  --text-primary:    #f1f5f9;  /* headings, primary copy */
+  --text-secondary:  #94a3b8;  /* subtitles, secondary copy */
+  --text-muted:      #475569;  /* disabled, placeholder, faint */
+  --text-on-accent:  #ffffff;  /* text on blue buttons */
+
+  /* ---- Semantic status ---- */
+  --status-success:  #22c55e;  /* cloud saved, margin line */
+  --status-danger:   #ef4444;  /* bleed line, destructive */
+  --status-warning:  #f59e0b;
+  --status-info:     #3b82f6;  /* safe-zone line */
+
+  /* ---- Dieline line system ---- */
+  --line-cut:        #111111;  /* solid black cut line */
+  --line-fold:       #888888;  /* dashed grey fold */
+  --line-bleed:      #ef4444;  /* red dashed bleed */
+  --line-margin:     #22c55e;  /* green dashed margin */
+  --line-safe:       #3b82f6;  /* blue dashed safe zone */
+
+  /* ---- Gold (PUREVÉ example brand — luxury packaging accent) ---- */
+  --gold:            #c9a84c;  /* foil gold */
+  --gold-bright:     #d8bc6a;
+  --gold-deep:       #a8893a;
+  --soap-black:      #111111;  /* matte black packaging base */
+
+  /* ---- Material swatch palette (box materials) ---- */
+  --mat-white:       #ffffff;
+  --mat-kraft:       #b08968;
+  --mat-charcoal:    #2a2622;
+  --mat-grey:        #9aa0a8;
+  --mat-tan:         #c89a6a;
+  --mat-copper:      #c47b3f;
+}

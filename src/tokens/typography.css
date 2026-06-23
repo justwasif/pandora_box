@@ -1,0 +1,41 @@
+/* ============================================================
+   PackQ — Typography tokens
+   UI: Inter. Display serif (example brand): Cormorant Garamond.
+   Mono: JetBrains Mono (dimensions, measurements).
+   ============================================================ */
+:root {
+  /* ---- Families ---- */
+  --font-ui:      'Inter', system-ui, -apple-system, sans-serif;
+  --font-serif:   'Cormorant Garamond', Georgia, serif;  /* luxury wordmark */
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+
+  /* ---- Weights ---- */
+  --fw-light:     300; /* @kind font */
+  --fw-regular:   400; /* @kind font */
+  --fw-medium:    500; /* @kind font */
+  --fw-semibold:  600; /* @kind font */
+  --fw-bold:      700; /* @kind font */
+
+  /* ---- Type scale (px) ---- */
+  --fs-page-title:  24px; /* "Box Types" — 24 / 600 */
+  --fs-section:     18px; /* panel headings — "Dimensions" */
+  --fs-card-title:  17px; /* card name */
+  --fs-body:        14px; /* default body / inputs */
+  --fs-secondary:   13px; /* subtitles, secondary */
+  --fs-label:       13px; /* section labels (uppercase) */
+  --fs-small:       12px; /* meta, captions */
+  --fs-micro:       11px; /* badges, pills */
+
+  /* ---- Line heights ---- */
+  --lh-tight:   1.2; /* @kind font */
+  --lh-snug:    1.4; /* @kind font */
+  --lh-normal:  1.55; /* @kind font */
+
+  /* ---- Letter spacing ---- */
+  --ls-tight:   -0.01em; /* @kind font */
+  --ls-normal:  0; /* @kind font */
+  --ls-wide:    0.05em;   /* all-caps UI labels */
+  --ls-wider:   0.12em;   /* small caps meta */
+  --ls-luxury:  0.3em;    /* PUREVÉ wordmark */
+  --ls-luxury2: 0.4em;    /* LUXURY SOAP subtitle */
+}

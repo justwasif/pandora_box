@@ -1,0 +1,30 @@
+/* ============================================================
+   PackQ — Spacing & layout tokens
+   Strict 8px grid. All padding/margins are multiples of 8
+   (with a 4px half-step for tight component internals).
+   ============================================================ */
+:root {
+  /* ---- Spacing scale (8px grid) ---- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* ---- Layout dimensions ---- */
+  --sidebar-width:      220px;
+  --panel-left-width:   300px;  /* dimensions panel */
+  --panel-right-width:  280px;  /* material / elements panel */
+  --agent-panel-width:  380px;  /* PackQ AI panel */
+  --topbar-height:      72px;
+  --toolrail-width:     56px;   /* dieline left icon rail */
+
+  /* ---- Container gaps ---- */
+  --card-gap:           24px;   /* grid gutter between cards */
+  --content-pad:        32px;   /* main content padding */
+}

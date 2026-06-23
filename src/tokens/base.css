@@ -1,0 +1,31 @@
+/* ============================================================
+   PackQ — base resets & primitives.
+   Global element defaults + scrollbar hiding + selection.
+   ============================================================ */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Hide scrollbars (product is chrome-free) */
+* { scrollbar-width: none; }
+*::-webkit-scrollbar { display: none; }
+
+::selection { background: rgba(37, 99, 235, 0.30); }
+
+/* Caps-label helper used across panels */
+.ds-label {
+  font-size: var(--fs-label);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}

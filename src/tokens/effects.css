@@ -1,0 +1,35 @@
+/* ============================================================
+   PackQ — Effects: radii, shadows, glows, transitions
+   ============================================================ */
+:root {
+  /* ---- Corner radii ---- */
+  --radius-xs:    6px;   /* small chips, swatches frame */
+  --radius-sm:    8px;   /* inputs, buttons, icon buttons */
+  --radius-md:    10px;  /* panels, dropdown menus */
+  --radius-lg:    12px;  /* cards */
+  --radius-xl:    16px;  /* large containers */
+  --radius-pill:  999px; /* pills, badges, toolbar container */
+  --radius-circle: 50%;  /* avatars, color swatches */
+
+  /* ---- Shadows ---- */
+  --shadow-none:   none;
+  --shadow-card:   0 8px 24px rgba(0, 0, 0, 0.30);   /* card hover lift */
+  --shadow-panel:  0 12px 40px rgba(0, 0, 0, 0.45);  /* floating panels, dropdowns */
+  --shadow-modal:  0 24px 64px rgba(0, 0, 0, 0.55);
+
+  /* ---- Blue glow system (active / selected / AI) ---- */
+  --glow-blue-sm:  0 0 0 1px var(--border-selected), 0 0 16px var(--accent-blue-glow);
+  --glow-blue-md:  0 0 24px var(--accent-blue-glow);
+  --glow-blue-lg:  0 0 48px var(--accent-blue-glow), 0 0 16px rgba(59,130,246,0.5);
+
+  /* ---- Focus ring ---- */
+  --ring-focus:    0 0 0 1px var(--accent-blue), 0 0 0 4px var(--accent-blue-faint);
+
+  /* ---- Transitions (smooth, restrained) ---- */
+  --ease-out:      cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+  --ease-in-out:   cubic-bezier(0.65, 0, 0.35, 1); /* @kind other */
+  --dur-fast:      0.15s; /* @kind other */
+  --dur-base:      0.25s; /* @kind other */
+  --dur-slow:      0.4s; /* @kind other */
+  --transition-base: all var(--dur-base) var(--ease-out); /* @kind other */
+}

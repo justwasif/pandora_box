@@ -1,0 +1,10 @@
+/* PackQ webfonts.
+   PackQ's product UI is set in Inter (UI sans). The PUREVÉ example brand
+   uses a refined display serif (Cormorant Garamond — closest free match to
+   the gold foil wordmark in the reference mockups) and a wide-tracked label.
+   NOTE: loaded from Google Fonts. If you have licensed self-hosted binaries,
+   swap these @import lines for local @font-face rules. */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
