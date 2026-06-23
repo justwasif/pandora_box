@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+*.local
+.DS_Store
+
+# Local extraction of the source design zip (regeneratable from the .zip)
+packq_design_extracted/
+.vercel
+
+# Source design-system export (large binary; kept locally, not in git)
+PackQ Design System.zip
